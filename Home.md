@@ -1,6 +1,6 @@
 Welcome to the Browser_SkyJet_2 wiki!
 
-Welcome to the Browser_SkyJet wiki!
+
 
 **Руководитель проекта: Белоцерковский Д.**
 
